@@ -1,0 +1,17 @@
+:root {
+  /* Primary */
+  --primary: hsl(243, 100%, 62%);
+  --primary-dark: hsl(213, 96%, 18%);
+  --primary-light: hsl(228, 100%, 84%);
+
+  /* Neutral */
+  --text: hsl(213, 96%, 18%);
+  --text-muted: hsl(231, 11%, 63%);
+  --border: hsl(229, 24%, 87%);
+  --background: hsl(231, 100%, 99%);
+  --surface: hsl(0, 100%, 100%);
+  --surface-muted: hsl(218, 100%, 97%);
+
+  /* Feedback */
+  --danger: hsl(354, 84%, 57%);
+}
