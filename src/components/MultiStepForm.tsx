@@ -38,7 +38,7 @@ export default function MultiStepForm() {
     return () => clearTimeout(timeout);
   }, []);
   useEffect(() => {
-    if (!isLoaded) return;
+    if (!isLoaded || currentStep >= 5) return;
 
     const formState = {
       formData,
@@ -98,6 +98,7 @@ export default function MultiStepForm() {
     }
 
     if (currentStep === 4) {
+      localStorage.removeItem("multiStepForm");
       setCurrentStep(5);
     }
   }
